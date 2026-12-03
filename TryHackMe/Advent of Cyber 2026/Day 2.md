@@ -41,4 +41,3 @@ A: THM{Y0ur_P0st5_4r3_Clu35}
 Q: What is the flag for The Spare Key challenge?
 
 A: THM{MFA_St0ps_Br34ch3s}
-
