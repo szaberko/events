@@ -47,4 +47,3 @@ A: Buzz
 Q: What is the flag you receive after disabling the imposter's account?
 
 A: THM{b3tt1\_d4ngs\_l0ck3d\_0ut}
-
